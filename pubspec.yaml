@@ -1,0 +1,16 @@
+name: dark_dungeon
+description: Dark Dungeon 2D action adventure.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: 6.5.1
+  shared_preferences: 2.5.3
+
+flutter:
+  uses-material-design: true
